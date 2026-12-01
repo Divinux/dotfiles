@@ -256,7 +256,7 @@ if command -v pacman >/dev/null 2>&1; then
     alias r='sudo pacman -R'
     alias rr='sudo pacman -Rs'
     alias rrr='sudo pacman -Rns'
-    alias c='sudo pacman -Sc'
+    alias c='sudo pacman -Sc && yay -Yc && yay -Sc'
     alias y='yay -S'
     alias p='paru'
 elif command -v apt >/dev/null 2>&1; then
